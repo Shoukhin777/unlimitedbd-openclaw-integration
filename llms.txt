@@ -1,0 +1,18 @@
+# UnlimitedBD OpenClaw Integration
+
+> Probe OpenClaw gateway liveness, startup and readiness independently and classify degraded versus ready status without sending agent requests.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Fixture HTTP response statuses or one explicitly selected trusted gateway root origin.
+
+Outputs: Independent liveness/startup/readiness states and overall classification.
+
+Limits: Fixed read-only HTTP checks only. No OpenClaw agent calls, configuration changes or session access. Gateway version and authentication determine endpoint availability. HTTPS off loopback.

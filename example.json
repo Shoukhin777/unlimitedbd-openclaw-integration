@@ -1,0 +1,5 @@
+{
+  "healthz": 200,
+  "startupz": 200,
+  "readyz": 503
+}
